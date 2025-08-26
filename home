@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcade Hub</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .text-neon {
+            color: #00ff80; /* A bright, neon green */
+        }
+        /* Custom scrollbar for a sleeker look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #161b22;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #30363d;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #444c56;
+        }
+    </style>
+</head>
+<body class="bg-[#0d1117] text-[#c9d1d9]">
+
+    <!-- Header Section -->
+    <header class="bg-[#161b22] py-6 mb-8 shadow-lg">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-neon">
+                Arcade Hub
+            </h1>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#" class="text-lg hover:text-white transition-colors duration-200">Home</a></li>
+                    <li><a href="#" class="text-lg hover:text-white transition-colors duration-200">About</a></li>
+                    <li><a href="#" class="text-lg hover:text-white transition-colors duration-200">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Section - Game Grid -->
+    <main class="container mx-auto px-4 flex-grow">
+        <section class="text-center mb-12">
+            <h2 class="text-4xl sm:text-5xl font-extrabold mb-4 text-white">Your Source for Unblocked Fun</h2>
+            <p class="text-lg text-[#8b949e]">Dive into a world of free, accessible games right from your browser.</p>
+        </section>
+
+        <!-- Game Cards Container -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            <!-- Game Card 1 -->
+            <a href="#" class="block group">
+                <div class="bg-[#161b22] rounded-xl overflow-hidden shadow-2xl transform transition-all duration-300 hover:scale-[1.03]">
+                    <img src="https://placehold.co/600x400/21262d/c9d1d9?text=Game+1" alt="Placeholder image for Game 1" class="w-full h-40 object-cover rounded-t-xl transition-transform duration-300 group-hover:scale-110">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold mb-2 text-white">Retro Racer</h3>
+                        <p class="text-sm text-[#8b949e]">Speed through retro-style tracks and beat your high score.</p>
+                    </div>
+                </div>
+            </a>
+            
+            <!-- Game Card 2 -->
+            <a href="#" class="block group">
+                <div class="bg-[#161b22] rounded-xl overflow-hidden shadow-2xl transform transition-all duration-300 hover:scale-[1.03]">
+                    <img src="https://placehold.co/600x400/21262d/c9d1d9?text=Game+2" alt="Placeholder image for Game 2" class="w-full h-40 object-cover rounded-t-xl transition-transform duration-300 group-hover:scale-110">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold mb-2 text-white">Galactic Defender</h3>
+                        <p class="text-sm text-[#8b949e]">Protect the galaxy from invading alien fleets.</p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Game Card 3 -->
+            <a href="#" class="block group">
+                <div class="bg-[#161b22] rounded-xl overflow-hidden shadow-2xl transform transition-all duration-300 hover:scale-[1.03]">
+                    <img src="https://placehold.co/600x400/21262d/c9d1d9?text=Game+3" alt="Placeholder image for Game 3" class="w-full h-40 object-cover rounded-t-xl transition-transform duration-300 group-hover:scale-110">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold mb-2 text-white">Platformer Pro</h3>
+                        <p class="text-sm text-[#8b949e]">Jump and dash through challenging levels.</p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Game Card 4 -->
+            <a href="#" class="block group">
+                <div class="bg-[#161b22] rounded-xl overflow-hidden shadow-2xl transform transition-all duration-300 hover:scale-[1.03]">
+                    <img src="https://placehold.co/600x400/21262d/c9d1d9?text=Game+4" alt="Placeholder image for Game 4" class="w-full h-40 object-cover rounded-t-xl transition-transform duration-300 group-hover:scale-110">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold mb-2 text-white">Puzzle Quest</h3>
+                        <p class="text-sm text-[#8b949e]">Solve intricate puzzles to advance to the next stage.</p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Add more game cards here following the same structure -->
+            <!-- Use your own images and game descriptions -->
+
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-[#161b22] py-4 mt-8">
+        <div class="container mx-auto px-4 text-center text-sm text-[#8b949e]">
+            &copy; 2024 Arcade Hub. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
